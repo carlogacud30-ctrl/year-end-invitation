@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f20">
+  <meta name="description" content="You're invited to our year-end celebration at La Valle, Sogod, Cebu.">
+  <title>You're Invited | Year-End Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+<style>.top-actions{display:flex;gap:8px;align-items:center}@media(max-width:420px){.top-actions .sound-toggle{padding:8px 9px}.top-actions .sound-toggle span{font-size:9px}}</style>
+</head>
+<body>
+  <div class="starry-sky" aria-hidden="true"></div>
+  <div class="snowfall" id="snowfall" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Year-end celebration home"><span class="brand-mark">✳</span> THE YEAR-END GATHERING</a>
+    <div class="top-actions">
+      <button class="sound-toggle" id="snowToggle" type="button" aria-label="Toggle snowfall">❄ <span>Snow on</span></button>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-label="Toggle background music" aria-pressed="false">♫ <span>Music on</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="mailbox-stage" id="mailboxStage">
+        <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+        <div class="mailbox">
+          <div class="mailbox-flag"></div>
+          <div class="mailbox-roof"></div>
+          <div class="mailbox-body">
+            <div class="mailbox-slot"></div>
+            <div class="mailbox-label">YOU’RE<br>INVITED</div>
+            <div class="mailbox-door"></div>
+          </div>
+          <div class="mailbox-post"></div>
+          <div class="mailbox-base"></div>
+          <button class="letter" id="openInvite" type="button" aria-label="Open your invitation">
+            <span class="letter-seal">✳</span>
+            <span class="letter-text">You're<br><em>invited</em></span>
+            <span class="letter-sub">DECEMBER 30, 2026</span>
+          </button>
+        </div>
+        <p class="tap-hint" id="tapHint">TAP THE MAILBOX TO OPEN</p>
+      </div>
+    </section>
+
+    <section class="invitation" id="invitation" aria-hidden="true">
+      <div class="section-kicker">A celebration worth dressing up for</div>
+      <div class="invite-card">
+        <div class="invite-topline"><span>✦ &nbsp; SAVE THE DATE &nbsp; ✦</span></div>
+        <p class="script-small">You are warmly invited to</p>
+        <h2>Our Year-End<br><em>Celebration</em></h2>
+        <p class="invite-message">Let's gather, laugh, eat, and welcome the memories still waiting to happen.</p>
+        <div class="ornament">❧ &nbsp; ✧ &nbsp; ❧</div>
+        <p class="date-large">30 <span>DEC</span> 2026</p>
+        <p class="invite-place">LA VALLE · SOGOD, CEBU</p>
+        <a class="primary-button" href="#details">LET'S GET TO THE DETAILS <span>↘</span></a>
+      </div>
+    </section>
+
+    <section class="details-section" id="details">
+      <div class="section-heading">
+        <p class="eyebrow">THE IMPORTANT BITS</p>
+        <h2>Plan your <em>day.</em></h2>
+        <p>Everything you need to know before we meet.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card date-card">
+          <div class="detail-icon">✳</div><p class="card-label">WHEN</p>
+          <h3>Wednesday</h3>
+          <p class="detail-big">December 30,<br>2026</p>
+          <span class="card-foot">THE LAST DAYS OF THE YEAR</span>
+        </article>
+        <article class="detail-card time-card">
+          <div class="detail-icon">◷</div><p class="card-label">TIME</p>
+          <h3>Check-in</h3>
+          <p class="detail-big">2:00 PM<br><span>— 12:00 AM</span></p>
+          <span class="card-foot">COME WHEN YOU CAN</span>
+        </article>
+        <article class="detail-card location-card">
+          <div class="detail-icon">⌖</div><p class="card-label">WHERE</p>
+          <h3>La Valle</h3>
+          <p class="detail-big">Sogod,<br>Cebu</p>
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=La+Valle+Sogod+Cebu" target="_blank" rel="noopener">OPEN LOCATION IN MAP ↗</a>
+        </article>
+        <article class="detail-card fee-card">
+          <div class="detail-icon">₱</div><p class="card-label">ENTRANCE</p>
+          <h3>Entrance fee</h3>
+          <p class="detail-big">₱850</p>
+          <span class="card-foot">PER PERSON</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="location-section" id="location">
+      <div class="location-copy">
+        <p class="eyebrow">MEET US HERE</p>
+        <h2>A little escape<br>at <em>La Valle.</em></h2>
+        <p>Join us in Sogod, Cebu for a relaxed year-end get-together. Tap the map to open directions and check the route before you head out.</p>
+        <a class="primary-button" href="https://www.google.com/maps/search/?api=1&query=La+Valle+Sogod+Cebu" target="_blank" rel="noopener">FIND US ON MAP <span>↗</span></a>
+        <p class="map-note">Map search opens Google Maps. The exact pin can be updated once the resort's map link is provided.</p>
+      </div>
+      <a class="map-panel" href="https://www.google.com/maps/search/?api=1&query=La+Valle+Sogod+Cebu" target="_blank" rel="noopener" aria-label="Open La Valle Sogod Cebu in Google Maps">
+        <div class="map-grid"></div><div class="map-road road-a"></div><div class="map-road road-b"></div>
+        <div class="map-pin"><span>⌖</span></div>
+        <div class="map-caption"><strong>LA VALLE</strong><span>SOGOD, CEBU · OPEN MAP ↗</span></div>
+      </a>
+    </section>
+
+    <section class="resort-section">
+      <div class="section-heading">
+        <p class="eyebrow">THE PLACE & THE VIBE</p>
+        <h2>See you <em>there.</em></h2>
+        <p>A little preview of La Valle, from the welcoming entrance to the pool and campfire.</p>
+      </div>
+      <div class="photo-gallery">
+        <figure class="photo-placeholder photo-one">
+          <img src="assets/entrance.jpg" alt="La Valle resort entrance" loading="lazy">
+          <figcaption><strong>LA VALLE ENTRANCE</strong><small>THE WELCOME TO YOUR ESCAPE</small></figcaption>
+        </figure>
+        <figure class="photo-placeholder photo-two">
+          <img src="assets/lavalle3.jpg" alt="Pool view at La Valle" loading="lazy">
+          <figcaption><strong>POOL VIEW</strong><small>TAKE A MOMENT TO UNWIND</small></figcaption>
+        </figure>
+        <figure class="photo-placeholder photo-three">
+          <img src="assets/campfire.jpg" alt="Campfire at La Valle" loading="lazy">
+          <figcaption><strong>CAMPFIRE</strong><small>COZY EVENINGS & GOOD COMPANY</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="dress-section">
+      <div class="dress-art"><div class="hanger">♧</div><span>THE LOOK</span></div>
+      <div class="dress-copy">
+        <p class="eyebrow">COME IN YOUR BEST LOOK</p>
+        <h2>Year-end<br><em>outfit.</em></h2>
+        <p>Dress up in your favorite year-end fit. Make it festive, make it yours, and bring your best energy.</p>
+        <div class="dress-tags"><span>✨ FESTIVE</span><span>🥂 CELEBRATORY</span><span>YOU, BUT EXTRA</span></div>
+      </div>
+    </section>
+
+    <section class="food-section fee-highlight">
+      <div class="food-inner">
+        <p class="eyebrow">YOUR YEAR-END ESCAPE AWAITS</p>
+        <h2>One little fee.<br><em>A night to remember.</em></h2>
+        <p>Entrance is just <strong>₱850 per person</strong>. Come ready to relax, enjoy the resort views, and make one more beautiful memory before the year ends.</p>
+        <div class="food-stamp">₱850<br><small>PER PERSON</small></div>
+        <p class="fee-note">DECEMBER 30, 2026 · LA VALLE, SOGOD</p>
+      </div>
+    </section>
+
+    <section class="rsvp-section" id="rsvp">
+      <div class="section-heading">
+        <p class="eyebrow">WE HOPE YOU CAN MAKE IT</p>
+        <h2>Will we see <em>you?</em></h2>
+        <p>The night wouldn't be complete without you! Let me know if you'll be joining us. I'd love to celebrate this special evening with you.</p>
+      </div>
+      <div class="rsvp-contact">
+        <a class="primary-button" href="https://m.me/syespante" target="_blank" rel="noopener noreferrer">LET'S CHAT! <span>↗</span></a>
+        <p class="form-disclaimer">Tap the button to message me directly on Facebook Messenger.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>✳</span><p>Here's to ending the year together.</p><small>DECEMBER 30, 2026 · LA VALLE, SOGOD CEBU</small></footer>
+  <audio id="backgroundMusic" src="assets/christmas.m4a" loop preload="auto" playsinline></audio>
+  <script src="script.js"></script>
+</body>
+</html>
